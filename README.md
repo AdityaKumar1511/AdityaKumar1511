@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Hi, I'm Aditya Kumar. I build full stack apps and solve problems. 2nd-year CSE @ NIT Patna." />
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <a href="https://adityakumar15.vercel.app"><img src="./assets/btn-portfolio.svg" width="18.6%" alt="Portfolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/aditya-kumar-57a988374/"><img src="./assets/btn-linkedin.svg" width="18.6%" alt="LinkedIn" /></a>&nbsp;
@@ -10,17 +10,17 @@
 <a href="https://adityakumar15.vercel.app/resume.pdf"><img src="./assets/btn-resume.svg" width="18.6%" alt="Resume" /></a>&nbsp;
 <a href="mailto:aditya.kumar00706@gmail.com"><img src="./assets/btn-gmail.svg" width="18.6%" alt="Gmail" /></a>
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="./assets/about.svg" width="100%" alt="Second-year CSE student at NIT Patna (CGPA 8.54), DSA Team Lead of Runtime at Web & Coding Club, Web Team Lead at Robotics Club, and 9 merged external PRs. 476 LeetCode solved, 1510 contest rating, Codeforces 1376 (Pupil)." />
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="./assets/h-stack.svg" width="100%" alt="My toolkit is ready to use for whatever comes next" />
 <br/>
 <img src="./assets/stack.svg" width="100%" alt="Languages: C++, Python, TypeScript, JavaScript, Go, C. Web & APIs: Next.js, React, Node.js, Hono, FastAPI, Tailwind CSS. Data & ML: PostgreSQL, Supabase, Drizzle ORM, pg-boss, scikit-learn, OpenCV, SHAP. Tools: Git, GitHub Actions, Docker, Vercel, CMake, Solidity, VRF." />
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="./assets/h-projects.svg" width="100%" alt="Things I have shipped, built to hold up under real load" />
 <br/>
@@ -57,7 +57,7 @@
 
 <p><sub>Also built: <a href="https://github.com/AdityaKumar1511/CipherKit"><b>CipherKit</b></a> (C++17 library) &middot; <a href="https://github.com/AdityaKumar1511/sih26188"><b>Sentinel</b></a> (SIH 2026 AI doc screening) &middot; <a href="https://github.com/AdityaKumar1511/bitcoin-traffic-analyzer"><b>Bitcoin Traffic Analyzer</b></a> (SIH 2026 ML)</sub></p>
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="./assets/h-stats.svg" width="100%" alt="Commits, streaks and other evidence" />
 <br/>
@@ -65,11 +65,11 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AdityaKumar1511&theme=github_dark" width="49%" alt="GitHub stats" />&nbsp;
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AdityaKumar1511&theme=github_dark" width="49%" alt="Top languages by repository" />
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="https://streak-stats.demolab.com?user=AdityaKumar1511&hide_border=true&border_radius=18&disable_animations=true&background=1C1B1B&stroke=2D2B2B&ring=F5CE45&fire=F2894B&currStreakLabel=F5CE45&sideLabels=BDB8B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A6DB5B" width="60%" alt="GitHub streak" />
 
-<br/><br/>
+<!-- <br/><br/> -->
 
 <img src="./assets/h-connect.svg" width="100%" alt="Let's build together. Open to internships and collaborations." />
 
